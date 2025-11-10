@@ -1,0 +1,64 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML ES MUY FACIL",
+      "important": false
+    },
+    {
+      "id": "2",
+      "content": "Los browsers solo puede ejecutar codigo JavaScritp",
+      "important": false
+    },
+    {
+      "id": "3",
+      "content": "GET y POST son los metodos mas importantes del protocolo HTTP",
+      "important": true
+    },
+    {
+      "id": "4",
+      "content": "React funciona del lado del cliente",
+      "important": true
+    },
+    {
+      "id": "ba96",
+      "content": "hola",
+      "important": false
+    },
+    {
+      "id": "3562",
+      "content": "holaa",
+      "important": true
+    },
+    {
+      "id": "9c9c",
+      "content": "dsd",
+      "important": false
+    },
+    {
+      "id": "a04d",
+      "content": "",
+      "important": false
+    },
+    {
+      "id": "2294",
+      "content": "",
+      "important": true
+    },
+    {
+      "id": "2a88",
+      "content": "",
+      "important": true
+    },
+    {
+      "id": "963a",
+      "content": "",
+      "important": false
+    },
+    {
+      "id": "d5ca",
+      "content": "",
+      "important": false
+    }
+  ]
+}
